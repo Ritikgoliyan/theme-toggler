@@ -1,0 +1,141 @@
+/* Smooth theme transition */
+body {
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Light & Dark body styles */
+body.light {
+    background: #ffffff;
+
+    /* Light Navbar */
+    .navbar-light {
+        background-color: #ffffff !important;
+        color: #111 !important;
+    }
+
+    .navbar-light .nav-link {
+        color: #111 !important;
+    }
+
+    /* Dark Navbar */
+    .navbar-dark {
+        background-color: #111 !important;
+        color: #fff !important;
+    }
+
+    .navbar-dark .nav-link {
+        color: #fff !important;
+    }
+
+    .navbar-dark .nav-link:hover,
+    .navbar-light .nav-link:hover {
+        color: #ffc107 !important;
+    }
+
+    color: #222;
+}
+
+body.dark {
+    background: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Header blur glass effect */
+.hotel-header {
+    backdrop-filter: blur(12px);
+}
+
+/* Toggle Switch Style */
+.theme-switch {
+    width: 60px;
+    height: 28px;
+    background: #ccc;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 3px 6px;
+    justify-content: space-between;
+}
+
+.switch-circle {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s ease-in-out;
+}
+
+.switch-circle.light {
+    left: 3px;
+}
+
+.switch-circle.dark {
+    left: 32px;
+}
+
+/* Navbar text color adjust */
+.hotel-header.dark .logo,
+.hotel-header.dark nav,
+.hotel-header.dark li {
+    color: white;
+}
+
+/* Wrapper alignment */
+.theme-toggle-wrapper {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* Icon beside toggle */
+.theme-icon {
+    font-size: 1.4rem;
+    user-select: none;
+}
+
+/* Toggle Background Track */
+.theme-toggle {
+    width: 55px;
+    height: 28px;
+    background: #ccc;
+    border-radius: 50px;
+    position: relative;
+    transition: background 0.3s ease-in-out;
+}
+
+/* Thumb (circle) */
+.toggle-thumb {
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Thumb positions */
+.toggle-thumb.light {
+    transform: translateX(2px);
+}
+
+.toggle-thumb.dark {
+    transform: translateX(28px);
+}
+
+/* Background color based on theme */
+.hotel-header.light .theme-toggle {
+    background: #e7e7e7;
+}
+
+.hotel-header.dark .theme-toggle {
+    background: #444;
+}
+
+/* Hover effect */
+.theme-toggle:hover {
+    box-shadow: 0 0 8px rgba(255, 193, 7, 0.7);
+}

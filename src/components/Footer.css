@@ -1,0 +1,59 @@
+.footer-section {
+    padding-top: 40px;
+    padding-bottom: 30px;
+    transition: 0.4s;
+}
+
+/* Light Theme Footer */
+.footer-section.light {
+    background: #f8f9fa;
+    color: #222;
+}
+
+/* Dark Theme Footer */
+.footer-section.dark {
+    background: #111;
+    color: #fff;
+}
+
+.footer-title {
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.footer-sub {
+    opacity: 0.8;
+}
+
+.social-icons a {
+    font-size: 1.4rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section.light .social-icons a {
+    color: #111;
+}
+
+.footer-section.dark .social-icons a {
+    color: #fff;
+}
+
+.social-icons a:hover {
+    color: #ffc107;
+}
+
+.footer-line {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 1rem auto;
+    width: 60%;
+}
+
+.footer-section.light .footer-line {
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+copyright {
+    opacity: 0.9;
+    font-size: 0.95rem;
+}

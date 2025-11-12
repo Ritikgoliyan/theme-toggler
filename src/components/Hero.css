@@ -1,0 +1,95 @@
+.hero-section {
+    height: 80vh;
+    position: relative;
+    background-image: url("https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1400&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 80px;
+}
+
+.booking-box {
+    background: white;
+    width: 300px;
+}
+
+.dark .booking-box {
+    background: #222;
+    color: white;
+}
+
+.hero-section.light .overlay {
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.hero-section.dark .overlay {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-text h1 {
+    font-weight: 700;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Glass blur effect form box */
+.booking-box {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    width: 330px;
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+
+.dark .booking-box {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Form Inputs */
+.input-field {
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: 0.3s;
+}
+
+.input-field:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.4);
+}
+
+/* Title inside form */
+.booking-box h5 {
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.dark .booking-box h5 {
+    color: #fff;
+}
+
+/* Make hero text readable */
+.hero-text h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Improve overlay contrast */
+.hero-section.light .overlay {
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-section.dark .overlay {
+    background: rgba(0, 0, 0, 0.6);
+}
